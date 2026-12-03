@@ -1,0 +1,27 @@
+{
+  "skill": "liquidity-regime",
+  "version": "1.0.0",
+  "date": "2026-12-03",
+  "regime": "neutral",
+  "strength": 53.9,
+  "components": {
+    "balance_sheet_trend": {
+      "score": 50.0,
+      "direction": "neutral"
+    },
+    "rate_direction": {
+      "score": 50.0,
+      "direction": "neutral"
+    },
+    "m2_growth": {
+      "score": 67.25055272949507,
+      "direction": "expanding"
+    },
+    "yield_curve": {
+      "score": 53.15,
+      "direction": "expanding"
+    }
+  },
+  "implication": "Mixed signals. Preserve capital. Wait for clearer regime.",
+  "source": "FRED API"
+}
