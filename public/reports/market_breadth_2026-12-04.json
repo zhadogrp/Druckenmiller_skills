@@ -2,25 +2,25 @@
   "skill": "market-breadth",
   "version": "1.1.0",
   "date": "2026-12-04",
-  "composite_score": 54.3,
-  "health": "neutral",
+  "composite_score": 63.5,
+  "health": "healthy",
   "blow_off_risk": false,
   "blow_off_warning": "",
-  "implication": "Mixed breadth. Some sectors leading, others lagging. No clear blow-off pattern but not broad-based either. Use liquidity and earnings signals as primary conviction drivers.",
+  "implication": "Broad participation confirmed. Equal-weight keeping pace with cap-weight. Small caps participating. Most sectors positive. Druckenmiller breadth condition met -- gains not concentrated in mega-caps.",
   "components": {
     "ew_vs_cw": {
-      "score": 64.5,
+      "score": 76.2,
       "direction": "healthy",
-      "ew_3m_pct": -0.6,
-      "cw_3m_pct": -3.51,
-      "divergence": 2.91
+      "ew_3m_pct": -0.38,
+      "cw_3m_pct": -5.61,
+      "divergence": 5.23
     },
     "small_vs_large": {
-      "score": 34.3,
-      "direction": "concentrated",
-      "small_3m_pct": -7.19,
-      "large_3m_pct": -3.27,
-      "divergence": -3.92
+      "score": 50.0,
+      "direction": "neutral",
+      "small_3m_pct": -7.77,
+      "large_3m_pct": -5.34,
+      "divergence": -2.43
     },
     "sector_breadth": {
       "score": 55.6,
@@ -28,15 +28,15 @@
       "positive_sectors": 5,
       "negative_sectors": 4,
       "sector_returns": {
-        "Technology": -8.51,
-        "Financials": -2.51,
-        "Healthcare": 5.58,
-        "Energy": 1.24,
-        "Industrials": -4.2,
-        "Consumer Dis": 3.31,
-        "Staples": 6.99,
-        "Materials": -2.29,
-        "Utilities": 3.37
+        "Technology": -14.64,
+        "Financials": -2.13,
+        "Healthcare": 8.46,
+        "Energy": 1.6,
+        "Industrials": -4.3,
+        "Consumer Dis": 3.74,
+        "Staples": 9.58,
+        "Materials": -0.75,
+        "Utilities": 3.6
       }
     }
   },

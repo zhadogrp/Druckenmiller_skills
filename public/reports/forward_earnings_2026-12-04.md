@@ -12,7 +12,7 @@ Analyst EPS revisions (30d) + EPS trend vs 30d ago + next-year growth estimate
 ## Sector Ranking (forward EPS revision momentum)
 | Rank | Sector | Score | Direction | Up revised | Next-yr growth |
 |------|--------|-------|-----------|------------|----------------|
-| 1 | Technology | 76.0 | up | 9/10 | +39.4% |
+| 1 | Technology | 76.0 | up | 9/10 | +39.3% |
 | 2 | Industrials | 67.3 | up | 6/6 | +13.2% |
 | 3 | Financials | 66.6 | up | 6/6 | +11.6% |
 | 4 | Consumer Discret. | 64.4 | up | 5/5 | +11.1% |

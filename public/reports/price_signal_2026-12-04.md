@@ -1,7 +1,7 @@
 # Price Signal Analysis -- 2026-12-04
 
 **Overall**: `NEUTRAL`
-**Score**: 43.6 / 100
+**Score**: 45.2 / 100
 
 ## Implication
 Mixed price signals. Some stocks acting well, others lagging. No clear divergence pattern. Treat as neutral input to synthesizer. Note: Druckenmiller acknowledged algo trading has reduced reliability of this signal in recent years.
@@ -12,7 +12,7 @@ Mixed price signals. Some stocks acting well, others lagging. No clear divergenc
 | Technology | 42.0 | neutral | 1 | 2 |
 | Financials | 34.0 | bearish | 1 | 3 |
 | Healthcare | 58.0 | neutral | 1 | 0 |
-| Energy | 34.0 | bearish | 0 | 2 |
+| Energy | 42.0 | neutral | 1 | 2 |
 | Industrials | 50.0 | neutral | 2 | 2 |
 
 ## Notable Divergences (watch carefully)

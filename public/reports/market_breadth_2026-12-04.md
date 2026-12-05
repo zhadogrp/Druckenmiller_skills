@@ -1,35 +1,35 @@
 # Market Breadth -- 2026-12-04
 
-**Health**: `NEUTRAL`
-**Score**: 54.3 / 100
+**Health**: `HEALTHY`
+**Score**: 63.5 / 100
 
 ## Implication
-Mixed breadth. Some sectors leading, others lagging. No clear blow-off pattern but not broad-based either. Use liquidity and earnings signals as primary conviction drivers.
+Broad participation confirmed. Equal-weight keeping pace with cap-weight. Small caps participating. Most sectors positive. Druckenmiller breadth condition met -- gains not concentrated in mega-caps.
 
 ## Component Scores
 | Component | Score | Signal |
 |-----------|-------|--------|
-| EW vs CW (mega-cap concentration) | 64.5 | healthy |
-| Small vs Large cap | 34.3 | concentrated |
+| EW vs CW (mega-cap concentration) | 76.2 | healthy |
+| Small vs Large cap | 50.0 | neutral |
 | Sector breadth | 55.6 | neutral |
 
 ## Detail
-- Equal-weight (RSP) 3M: -0.6% | Cap-weight (SPY) 3M: -3.5% | Divergence: +2.9%
-- Russell 2000 3M: -7.2% | S&P 500 3M: -3.3%
+- Equal-weight (RSP) 3M: -0.4% | Cap-weight (SPY) 3M: -5.6% | Divergence: +5.2%
+- Russell 2000 3M: -7.8% | S&P 500 3M: -5.3%
 - Sectors positive: 5/9
 
 ## Sector Returns (3M)
 | Sector | Return |
 |--------|--------|
-| Staples | +7.0% |
-| Healthcare | +5.6% |
-| Utilities | +3.4% |
-| Consumer Dis | +3.3% |
-| Energy | +1.2% |
-| Materials | -2.3% |
-| Financials | -2.5% |
-| Industrials | -4.2% |
-| Technology | -8.5% |
+| Staples | +9.6% |
+| Healthcare | +8.5% |
+| Consumer Dis | +3.7% |
+| Utilities | +3.6% |
+| Energy | +1.6% |
+| Materials | -0.8% |
+| Financials | -2.1% |
+| Industrials | -4.3% |
+| Technology | -14.6% |
 
 ## Druckenmiller Principle
 > "My technical analysis showed that the breadth wasn't there --
