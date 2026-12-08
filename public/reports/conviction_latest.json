@@ -1,12 +1,12 @@
 {
   "skill": "conviction-synthesizer",
   "version": "1.0.0",
-  "date": "2026-12-04",
-  "conviction_score": 56.7,
+  "date": "2026-12-08",
+  "conviction_score": 56.5,
   "conviction_zone": "moderate",
   "equity_range": "50-69%",
   "action": "維持標準倉位。信號偏多但不夠清晰，等待更強的催化劑再加碼。",
-  "narrative": "流動性中性（54/100）——Fed 轉向跡象存在但尚未確認，等待更明確信號。 分析師正在上調盈利預期（61/100），這是 Druckenmiller 說的「conventional wisdom 尚未反映」的機會。 市場廣度健康（64/100）——漲跌勢分散，非大型股集中型市場。 股價信號出現 4 個背離（盈利好但股價跌），Druckenmiller：「幾乎必然是六個月後的壞消息預警。」",
+  "narrative": "流動性中性（54/100）——Fed 轉向跡象存在但尚未確認，等待更明確信號。 分析師正在上調盈利預期（61/100），這是 Druckenmiller 說的「conventional wisdom 尚未反映」的機會。 股價信號出現 4 個背離（盈利好但股價跌），Druckenmiller：「幾乎必然是六個月後的壞消息預警。」",
   "druck_quote": "When you don't see it, don't swing.",
   "blow_off_risk": false,
   "notable_divergences": [
@@ -17,7 +17,7 @@
   ],
   "components": {
     "liquidity-regime": {
-      "score": 53.9,
+      "score": 53.5,
       "direction": "neutral",
       "weight": 0.35,
       "stale": false
@@ -29,13 +29,13 @@
       "stale": false
     },
     "market-breadth": {
-      "score": 63.5,
-      "direction": "healthy",
+      "score": 61.1,
+      "direction": "neutral",
       "weight": 0.25,
       "stale": false
     },
     "price-signal": {
-      "score": 45.2,
+      "score": 48.4,
       "direction": "neutral",
       "weight": 0.15,
       "stale": false
