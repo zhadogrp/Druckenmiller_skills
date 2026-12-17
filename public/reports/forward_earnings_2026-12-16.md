@@ -16,11 +16,11 @@ Analyst EPS revisions (30d) + EPS trend vs 30d ago + next-year growth estimate
 | 2 | Industrials | 67.3 | up | 6/6 | +13.3% |
 | 3 | Financials | 66.6 | up | 6/6 | +11.5% |
 | 4 | Consumer Discret. | 64.3 | up | 5/5 | +10.9% |
-| 5 | Healthcare | 60.6 | up | 3/3 | +11.5% |
+| 5 | Healthcare | 60.6 | up | 3/3 | +11.6% |
 | 6 | Consumer Staples | 58.6 | up | 3/3 | +6.5% |
-| 7 | Materials | 57.1 | neutral | 3/4 | +7.9% |
+| 7 | Materials | 57.1 | neutral | 3/4 | +7.8% |
 | 8 | Utilities | 57.1 | neutral | 2/2 | +7.7% |
-| 9 | Energy | 35.0 | down | 2/10 | -7.4% |
+| 9 | Energy | 35.0 | down | 2/10 | -7.6% |
 
 ## Druckenmiller Principle
 > "What a company's been earning doesn't mean anything.

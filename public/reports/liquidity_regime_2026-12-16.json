@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "date": "2026-12-16",
   "regime": "neutral",
-  "strength": 53.8,
+  "strength": 53.9,
   "components": {
     "balance_sheet_trend": {
       "score": 50.0,
@@ -18,7 +18,7 @@
       "direction": "expanding"
     },
     "yield_curve": {
-      "score": 52.55,
+      "score": 52.85,
       "direction": "expanding"
     }
   },

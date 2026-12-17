@@ -1,7 +1,7 @@
 # Druckenmiller Conviction Briefing -- 2026-12-16
 
 ## 今日判斷
-**確信度**: 55.8 / 100  
+**確信度**: 54.0 / 100  
 **區間**: MODERATE  
 **建議倉位**: 50-69%
 
@@ -20,10 +20,10 @@
 ## 四大信號明細
 | 信號 | 分數 | 方向 | 權重 |
 |------|------|------|------|
-| liquidity-regime | 53.8 | neutral | 35% |
+| liquidity-regime | 53.9 | neutral | 35% |
 | forward-earnings | 60.3 | beat | 25% |
-| market-breadth | 59.3 | neutral | 25% |
-| price-signal | 46.8 | neutral | 15% |
+| market-breadth | 53.3 | neutral | 25% |
+| price-signal | 45.2 | neutral | 15% |
 
 ## Druckenmiller 語錄
 > "When you don't see it, don't swing."

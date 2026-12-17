@@ -2,7 +2,7 @@
   "skill": "price-signal",
   "version": "1.0.0",
   "date": "2026-12-16",
-  "overall_score": 46.8,
+  "overall_score": 45.2,
   "overall_direction": "neutral",
   "implication": "Mixed price signals. Some stocks acting well, others lagging. No clear divergence pattern. Treat as neutral input to synthesizer. Note: Druckenmiller acknowledged algo trading has reduced reliability of this signal in recent years.",
   "notable_divergences": [
@@ -13,10 +13,10 @@
   ],
   "sector_results": {
     "Technology": {
-      "score": 42.0,
-      "direction": "neutral",
+      "score": 34.0,
+      "direction": "bearish",
       "bullish": 1,
-      "bearish": 2
+      "bearish": 3
     },
     "Financials": {
       "score": 34.0,

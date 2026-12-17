@@ -2,41 +2,41 @@
   "skill": "market-breadth",
   "version": "1.1.0",
   "date": "2026-12-16",
-  "composite_score": 59.3,
+  "composite_score": 53.3,
   "health": "neutral",
   "blow_off_risk": false,
   "blow_off_warning": "",
   "implication": "Mixed breadth. Some sectors leading, others lagging. No clear blow-off pattern but not broad-based either. Use liquidity and earnings signals as primary conviction drivers.",
   "components": {
     "ew_vs_cw": {
-      "score": 81.8,
+      "score": 75.9,
       "direction": "healthy",
-      "ew_3m_pct": -2.63,
-      "cw_3m_pct": -8.98,
-      "divergence": 6.35
+      "ew_3m_pct": -3.93,
+      "cw_3m_pct": -9.11,
+      "divergence": 5.18
     },
     "small_vs_large": {
       "score": 50.0,
       "direction": "neutral",
-      "small_3m_pct": -11.22,
-      "large_3m_pct": -8.72,
-      "divergence": -2.5
+      "small_3m_pct": -12.35,
+      "large_3m_pct": -9.88,
+      "divergence": -2.47
     },
     "sector_breadth": {
-      "score": 33.3,
+      "score": 22.2,
       "direction": "concentrated",
-      "positive_sectors": 3,
-      "negative_sectors": 6,
+      "positive_sectors": 2,
+      "negative_sectors": 7,
       "sector_returns": {
-        "Technology": -18.36,
-        "Financials": -6.02,
-        "Healthcare": 7.15,
-        "Energy": -9.49,
-        "Industrials": -6.78,
-        "Consumer Dis": 1.49,
-        "Staples": 6.68,
-        "Materials": -5.03,
-        "Utilities": -2.28
+        "Technology": -19.0,
+        "Financials": -7.51,
+        "Healthcare": 5.64,
+        "Energy": -11.54,
+        "Industrials": -8.49,
+        "Consumer Dis": -0.07,
+        "Staples": 5.31,
+        "Materials": -7.16,
+        "Utilities": -2.88
       }
     }
   },
