@@ -1,8 +1,8 @@
 {
   "skill": "conviction-synthesizer",
   "version": "1.0.0",
-  "date": "2026-12-22",
-  "conviction_score": 54.4,
+  "date": "2026-12-23",
+  "conviction_score": 53.5,
   "conviction_zone": "moderate",
   "equity_range": "50-69%",
   "action": "維持標準倉位。信號偏多但不夠清晰，等待更強的催化劑再加碼。",
@@ -17,7 +17,7 @@
   ],
   "components": {
     "liquidity-regime": {
-      "score": 53.5,
+      "score": 53.9,
       "direction": "neutral",
       "weight": 0.35,
       "stale": false
@@ -29,13 +29,13 @@
       "stale": false
     },
     "market-breadth": {
-      "score": 55.5,
+      "score": 53.5,
       "direction": "neutral",
       "weight": 0.25,
       "stale": false
     },
     "price-signal": {
-      "score": 45.2,
+      "score": 42.0,
       "direction": "neutral",
       "weight": 0.15,
       "stale": false

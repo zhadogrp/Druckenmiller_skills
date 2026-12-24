@@ -1,0 +1,44 @@
+{
+  "skill": "market-breadth",
+  "version": "1.1.0",
+  "date": "2026-12-23",
+  "composite_score": 53.5,
+  "health": "neutral",
+  "blow_off_risk": false,
+  "blow_off_warning": "",
+  "implication": "Mixed breadth. Some sectors leading, others lagging. No clear blow-off pattern but not broad-based either. Use liquidity and earnings signals as primary conviction drivers.",
+  "components": {
+    "ew_vs_cw": {
+      "score": 68.8,
+      "direction": "healthy",
+      "ew_3m_pct": 1.02,
+      "cw_3m_pct": -2.73,
+      "divergence": 3.75
+    },
+    "small_vs_large": {
+      "score": 37.0,
+      "direction": "concentrated",
+      "small_3m_pct": -6.48,
+      "large_3m_pct": -3.23,
+      "divergence": -3.25
+    },
+    "sector_breadth": {
+      "score": 44.4,
+      "direction": "neutral",
+      "positive_sectors": 4,
+      "negative_sectors": 5,
+      "sector_returns": {
+        "Technology": -10.1,
+        "Financials": -2.09,
+        "Healthcare": 7.33,
+        "Energy": -5.62,
+        "Industrials": -0.84,
+        "Consumer Dis": 6.98,
+        "Staples": 6.81,
+        "Materials": -2.38,
+        "Utilities": 5.91
+      }
+    }
+  },
+  "source": "Yahoo Finance via yfinance (free)"
+}
