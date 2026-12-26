@@ -1,0 +1,44 @@
+{
+  "skill": "market-breadth",
+  "version": "1.1.0",
+  "date": "2026-12-25",
+  "composite_score": 64.3,
+  "health": "healthy",
+  "blow_off_risk": false,
+  "blow_off_warning": "",
+  "implication": "Broad participation confirmed. Equal-weight keeping pace with cap-weight. Small caps participating. Most sectors positive. Druckenmiller breadth condition met -- gains not concentrated in mega-caps.",
+  "components": {
+    "ew_vs_cw": {
+      "score": 78.0,
+      "direction": "healthy",
+      "ew_3m_pct": 2.9,
+      "cw_3m_pct": -2.71,
+      "divergence": 5.61
+    },
+    "small_vs_large": {
+      "score": 36.7,
+      "direction": "concentrated",
+      "small_3m_pct": -5.7,
+      "large_3m_pct": -2.38,
+      "divergence": -3.32
+    },
+    "sector_breadth": {
+      "score": 66.7,
+      "direction": "neutral",
+      "positive_sectors": 6,
+      "negative_sectors": 3,
+      "sector_returns": {
+        "Technology": -10.66,
+        "Financials": 1.14,
+        "Healthcare": 8.35,
+        "Energy": -2.5,
+        "Industrials": 0.99,
+        "Consumer Dis": 7.32,
+        "Staples": 8.4,
+        "Materials": -0.67,
+        "Utilities": 6.43
+      }
+    }
+  },
+  "source": "Yahoo Finance via yfinance (free)"
+}
